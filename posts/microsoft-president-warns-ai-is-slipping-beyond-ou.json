@@ -1,0 +1,16 @@
+{
+  "title": "Microsoft Urges Federal Oversight to Keep 'Dangerous' AI Models Under Control",
+  "snippet": "Microsoft President Brad Smith is calling on Congress to pass bipartisan AI safety legislation by 2027, warning that advanced artificial intelligence is rapidly edging beyond human control.",
+  "content": "<p>WASHINGTON — As artificial intelligence accelerates at a breakneck pace, Microsoft is sounding the alarm that the technology could soon slip past human oversight unless lawmakers step in with strict federal regulations.</p><p>In a sweeping policy proposal released Tuesday, Microsoft President Brad Smith urged Congress to enact a bipartisan AI safety law by the first half of 2027. The proposed framework would grant federal regulators the authority to conduct mandatory pre-release testing on frontier AI systems and halt the deployment of any model deemed potentially dangerous until adequate safeguards are put in place.</p><h2>A Push for Mandatory Controls and Cloud Accountability</h2><p>Beyond pre-deployment safety checks, Smith outlined several key restrictions aimed at curbing emerging national security risks. Under the tech giant's blueprint, lawmakers would restrict private firms from using AI tools tailored to crack encryption. The proposal also calls on Washington to impose bank-style \"Know Your Customer\" regulations on cloud infrastructure providers, requiring identity verification for clients seeking access to massive compute power or elevated high-risk AI capabilities.</p><p>In extreme cases, Smith suggested that the most high-risk frontiers of AI research might need to be restricted entirely to government-run national laboratories. While Microsoft has advocated for federal oversight since 2023, Tuesday's plan marks a significant escalation by explicitly proposing that regulators hold veto power over commercial product launches.</p><h2>Big Tech Reaches Consensus Amid Market Optimism</h2><p>Microsoft's call to action follows similar warnings from rival AI leaders. Last week, OpenAI urged policymakers to establish limits on how far AI capabilities should be permitted to exceed human intelligence. Meanwhile, Anthropic CEO Dario Amodei advocated for mandatory third-party safety evaluations and revealed that his firm had delayed training its next-generation model by at least six weeks to prioritize safety protocols.</p><p>Despite the sober warnings from industry executives, Wall Street appears unphased by the prospect of tighter government regulation. Capital continues to flow into top AI developers, with Microsoft stock edging up 0.5% in premarket trading following the announcement.</p>",
+  "tags": [
+    "Microsoft",
+    "Artificial Intelligence",
+    "AI Regulation",
+    "Brad Smith",
+    "Tech News"
+  ],
+  "slug": "microsoft-president-warns-ai-is-slipping-beyond-ou",
+  "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=800&auto=format&fit=crop&q=80",
+  "date": "2026-12-08T17:56:02.583Z",
+  "sourceUrl": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html"
+}
