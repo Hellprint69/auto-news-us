@@ -1,0 +1,16 @@
+{
+  "title": "Anthropic CEO Downplays Doomsday AI Risk, Calls for Industry 'Speed Limit'",
+  "snippet": "In a recent '60 Minutes' interview, Anthropic CEO Dario Amodei pushed back against claims that AI carries a 10% chance of human extinction, advocating instead for deliberate safety guardrails and regulatory oversight.",
+  "content": "<p>Dario Amodei, the CEO of AI safety pioneer Anthropic, addressed growing fears that artificial intelligence could pose an existential threat to humanity, downplaying alarming doomsday projections during an interview on <em>60 Minutes</em>.</p><p>Speaking with correspondent Ross Douthat at Anthropic's San Francisco headquarters, Amodei directly pushed back against statements made earlier this year by Evan Hubinger, the company's alignment science lead. Hubinger sparked widespread debate in September after suggesting a greater than 10% chance that AI could lead to human extinction within the next decade. Amodei countered that the actual risk is \"much lower\" and argued that viewing the issue through strict probability figures misses the point.</p><h2>A Step-by-Step Approach to Safety</h2><p>\"That's not the way I think about it,\" Amodei explained during the interview. \"There's a series of decisions that we have to make, that the rest of the industry has to make. And our job is to make sure at each step that we take we believe that step has very close to a zero percent chance of causing any catastrophe like that.\"</p><p>Anthropic, which recently staged the largest initial stock offering in history, has previously slowed down the development and release of certain AI models to prioritize safety evaluations. Amodei emphasized that avoiding catastrophic outcomes requires tech companies to rigorously evaluate each milestone before moving forward.</p><h2>Advocating for Federal Oversight</h2><p>Beyond internal guardrails, Amodei stressed the necessity of formal government regulation to prevent AI from advancing past humanity's ability to govern it. While acknowledging that tech leaders remain divided on the issue of strict government oversight, the Anthropic chief insisted that rules are essential to keep the technology manageable.</p><p>\"We need a speed limit on it, so that humans can see what's happening,\" Amodei told Douthat. \"We don't want AI to go by so fast it seems like an incomprehensible blur to humans. We want it going at human speed where we can track it and understand it.\"</p>",
+  "tags": [
+    "Artificial Intelligence",
+    "Anthropic",
+    "Dario Amodei",
+    "AI Safety",
+    "Tech Regulation"
+  ],
+  "slug": "anthropic-ceo-tells-60-minutes-ai-extinction-risk-",
+  "image": "https://media.zenfs.com/en/cbs_news_897/89251d5d9c1c6de93c040de003dc3b5e.jpg",
+  "date": "2026-12-14T07:31:49.711Z",
+  "sourceUrl": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"
+}
